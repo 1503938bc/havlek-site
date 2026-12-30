@@ -36,7 +36,7 @@ const MODES = [
     imageAlt: "A frame from an AI-generated video made from a single still photo of a woman by the sea",
     caption: "Generated from one still image. No timeline, no keyframes.",
     answer:
-      "Pick a photo in the Photo to Video app for iPhone and the AI generates a short video of it moving — a portrait that turns and blinks, a landscape whose water and clouds drift. A written prompt is <strong>optional</strong>: with no prompt the model infers plausible motion from the image itself, and with one you direct what moves. Ten models are available, clips run 1 to 20 seconds, and the highest resolution is 4K.",
+      "Pick a photo in the Photo to Video app for iPhone and the AI generates a short video of it moving — a portrait that turns and blinks, a landscape whose water and clouds drift. A written prompt is <strong>optional</strong>: with no prompt the model infers plausible motion from the image itself, and with one you direct what moves. Ten models are available, clips run 1 to 16 seconds, and the highest resolution is 4K.",
     steps: [
       ["Open the app", "Photo to Video opens on this mode — it is the home screen."],
       ["Pick a photo", "Choose any image from your camera roll."],
@@ -47,8 +47,8 @@ const MODES = [
     spec: [
       ["Input", "One image"],
       ["Output", "Video, 480p to 4K depending on model"],
-      ["Length", "1–20 seconds depending on model"],
-      ["Models", "Seedance 1.0 Pro (default), Seedance 2.0, MiniMax H3 Max, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse"],
+      ["Length", "1–16 seconds depending on model"],
+      ["Models", "Seedance 1.0 Pro (default), Seedance 2.0, MiniMax H3 Max, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse, Happy Wan"],
       ["Prompt", "Optional"],
       ["Platform", "iPhone (iOS). No Android or web version."],
       ["Pricing", "Credits per second of output, by model. No subscription."],
@@ -407,13 +407,13 @@ const MODES = [
       ["Input", "A text prompt only"],
       ["Output", "Video, 480p to 4K depending on model"],
       ["Length", "1–16 seconds depending on model"],
-      ["Models", "Seedance 1.0 Pro (default), Seedance 2.0, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse"],
+      ["Models", "Seedance 1.0 Pro (default), Seedance 2.0, MiniMax H3 Max, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse"],
       ["Prompt", "Required"],
       ["Platform", "iPhone (iOS). No Android or web version."],
       ["Pricing", "Credits per second of output, by model. No subscription."],
     ],
     modelGuidance:
-      "<strong>Seedance 1.0 Pro</strong> is the default and cheapest per second. <strong>Veo 3.1</strong> is the choice for 4K and for generated audio. <strong>Seedance 2.0</strong> holds up best on prompts with several things happening at once. <strong>Kling 3</strong> is strong on human figures. For quick drafts of an idea, <strong>Hailuo-02</strong> costs the least per attempt.",
+      "<strong>Seedance 1.0 Pro</strong> is the default and cheapest per second. <strong>Veo 3.1</strong> is the choice for 4K and for generated audio. <strong>Seedance 2.0</strong> holds up best on prompts with several things happening at once. <strong>Kling 3</strong> is strong on human figures. <strong>Hailuo-02</strong> is the next cheapest, useful for quick drafts of an idea.",
     tips: [
       "Write the shot, not the story. Subject, action, setting, camera — “low-angle shot of a red kite rising over wet sand, camera tilts up” beats a paragraph of narrative.",
       "One action per clip. Prompts asking for a sequence of events tend to produce neither.",
@@ -531,25 +531,25 @@ const MODES = [
     imageAlt: "A frame from an AI-generated video that combined several separate reference images into one scene",
     caption: "Several reference images, one generated scene.",
     answer:
-      "Select up to <strong>seven</strong> reference images — people, objects, backgrounds or style references — describe how they should relate, and the AI generates one scene containing them. In the Photo to Video app for iPhone this is <strong>Fusion</strong> mode. Four models support it and clips run 1 to 16 seconds.",
+      "Select up to <strong>seven</strong> reference images — people, objects, backgrounds or style references — describe how they should relate, and the AI generates one scene containing them. In the Photo to Video app for iPhone this is <strong>Fusion</strong> mode. Five models support it and clips run 1 to 16 seconds.",
     steps: [
       ["Open Fusion", "In the app, go to Modes and choose Fusion."],
       ["Add 1 to 7 references", "Subjects, backgrounds, or images that carry the style you want."],
       ["Describe the interaction", "Say how the references relate — who is where, doing what, in which setting."],
-      ["Choose a model, length and resolution", "Four models support this mode; see the table below."],
+      ["Choose a model, length and resolution", "Five models support this mode; see the table below."],
       ["Generate and save", "Save the composed clip to your camera roll."],
     ],
     spec: [
       ["Input", "1–7 reference images"],
       ["Output", "Video, 360p to 1080p depending on model"],
       ["Length", "1–16 seconds depending on model"],
-      ["Models", "Seedance 2.0 (default), Kling 3, Vidu Q3, Happy Horse"],
+      ["Models", "Seedance 2.0 (default), MiniMax H3 Max, Kling 3, Vidu Q3, Happy Horse"],
       ["Prompt", "Required — it describes how the references interact"],
       ["Platform", "iPhone (iOS). No Android or web version."],
       ["Pricing", "Credits per second of output, by model. No subscription."],
     ],
     modelGuidance:
-      "<strong>Seedance 2.0</strong> is the default and the most reliable at keeping several subjects recognisable at once. <strong>Vidu Q3</strong> allows the longest clips. <strong>Kling 3</strong> is the pick when the references are people and the result needs believable bodies. <strong>Happy Horse</strong> is the cheapest per attempt, useful while you are still working out the prompt.",
+      "<strong>Seedance 2.0</strong> is the default and the most reliable at keeping several subjects recognisable at once. <strong>Vidu Q3</strong> allows the longest clips. <strong>Kling 3</strong> is the pick when the references are people and the result needs believable bodies. <strong>MiniMax H3 Max</strong> is the cheapest per second, useful while you are still working out the prompt.",
     tips: [
       "Fewer references usually beats more. Two or three well-chosen images hold together better than seven competing ones.",
       "Say explicitly what each reference is for — “the woman from the first image, the beach from the second”. Left implicit, the model guesses.",
