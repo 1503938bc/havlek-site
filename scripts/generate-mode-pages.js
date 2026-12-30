@@ -46,25 +46,25 @@ const MODES = [
     ],
     spec: [
       ["Input", "One image"],
-      ["Output", "Video, 480p to 4K depending on model"],
+      ["Output", "Video, 360p to 4K depending on model"],
       ["Length", "1–16 seconds depending on model"],
-      ["Models", "Seedance 1.0 Pro (default), Seedance 2.0, MiniMax H3 Max, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse, Happy Wan"],
+      ["Models", "Happy Wan (default), Seedance 1.0 Pro, Seedance 2.0, MiniMax H3 Max, Veo 3.1, Kling 3, Wan 2.7, Vidu Q3, Hailuo-02, Happy Horse"],
       ["Prompt", "Optional"],
       ["Platform", "iPhone (iOS). No Android or web version."],
       ["Pricing", "Credits per second of output, by model. No subscription."],
     ],
     modelGuidance:
-      "<strong>Seedance 1.0 Pro</strong> is the default and the cheapest per second — the right first try for any photo. <strong>Veo 3.1</strong> is the one to pick when you need 4K or synchronised audio. <strong>Seedance 2.0</strong> handles complex scenes and camera movement most convincingly, at a higher cost per second. <strong>MiniMax H3 Max</strong> is the one that gives a character lip-synced speech. <strong>Hailuo-02</strong> is a quick, cheaper option for simple subject motion.",
+      "<strong>Happy Wan</strong> is the default: video with sound, up to 15 seconds and 1080p. <strong>Seedance 1.0 Pro</strong> is the cheapest per second, good for trying out several ideas. <strong>Veo 3.1</strong> and <strong>Kling 3</strong> are the two that reach 4K. <strong>Seedance 2.0</strong> handles complex scenes and camera movement most convincingly, at a higher cost per second. <strong>MiniMax H3 Max</strong> is the one that gives a character lip-synced speech. <strong>Hailuo-02</strong> is a quick, cheaper option for simple subject motion.",
     tips: [
       "A clear single subject animates far better than a busy scene. Crop before you generate.",
       "Describe movement, not appearance. “Her hair lifts in the wind” gives the model something to do; “beautiful photo” does not.",
-      "Start at 4–5 seconds. It costs a fraction of a 20-second clip and tells you whether the prompt works.",
+      "Start at 4–5 seconds. It costs a fraction of a 15-second clip and tells you whether the prompt works.",
       "If one model refuses an image, try another — each has its own content rules and switching is free.",
     ],
     useCases: [
       [
             "A family photo you have only ever seen as a still",
-            "One image is all it needs, and the prompt is optional — leave it blank and the model infers breathing, blinking and small head movement on its own. Start on Seedance 1.0 Pro at 4 seconds; longer clips tend to drift on faces.",
+            "One image is all it needs, and the prompt is optional — leave it blank and the model infers breathing, blinking and small head movement on its own. Start at 4 seconds; longer clips tend to drift on faces.",
             "she breathes and blinks, small natural head movement, camera holds still"
       ],
       [
@@ -88,7 +88,7 @@ const MODES = [
       ["Can AI animate a still photo?", "Yes. Given one image it generates frames of that scene in motion, rather than panning or zooming across the original."],
       ["Do you need to write a prompt?", "No. For this mode the prompt is optional — without one the model infers motion from the image. A prompt gives you control over what moves."],
       ["How long can the video be?", "From 1 to 16 seconds depending on the model. Vidu Q3 allows the longest clips; Veo 3.1 is fixed at 4, 6 or 8 seconds."],
-      ["Can it produce 4K?", "Yes, with Veo 3.1. The other models top out at 1080p."],
+      ["Can it produce 4K?", "Yes, with Veo 3.1 or Kling 3. The other models top out at 1080p or lower."],
       ["Is it free?", "The app is free to install and there is no subscription. Generating uses credits, which you buy in one-time packs and which never expire."],
     ],
   },
