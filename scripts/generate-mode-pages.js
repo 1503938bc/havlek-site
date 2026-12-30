@@ -122,7 +122,7 @@ const MODES = [
       ["Pricing", "Credits per second of output, by model. No subscription."],
     ],
     modelGuidance:
-      "<strong>Seedance 1.0 Pro</strong> is the default and the cheapest per second, with 2\u201312 second clips up to 1080p \u2014 the right starting point for most transitions. <strong>Veo 3.1</strong> is the only model here that outputs 4K, at fixed 4, 6 or 8 seconds. <strong>Vidu Q3</strong> allows the longest clips, up to 16 seconds. <strong>Kling 3</strong> is 1080p-only and costs roughly twice the default per second, but handles human motion distinctively well.",
+      "<strong>Seedance 1.0 Pro</strong> is the default, with 2\u201312 second clips up to 1080p \u2014 the right starting point for most transitions, and the cheapest way to make a short one. <strong>Hailuo-02</strong> costs the least per second, at 6 or 10 seconds. <strong>Veo 3.1</strong> is the only model here that outputs 4K, at fixed 4, 6 or 8 seconds. <strong>Vidu Q3</strong> allows the longest clips, up to 16 seconds. <strong>Kling 3</strong> is 1080p-only, costs slightly less per second than the default does at 1080p, and handles human motion distinctively well.",
     tips: [
       "Keep the two frames close in framing and lighting. The further apart they are, the more the result reads as a stylised morph instead of real movement.",
       "Describe motion, not appearance. \u201cTurns her head and smiles\u201d gives the model something to animate; \u201cbeautiful portrait\u201d does not.",
